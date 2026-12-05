@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="65%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0b1020" />
+    </radialGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="brainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="55%" stop-color="#6ee7b7" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+    <linearGradient id="sparkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5" />
+      <stop offset="100%" stop-color="#c4b5fd" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed deep slate background -->
+  <rect width="512" height="512" fill="url(#bgGlow)" />
+
+  <!-- Subtle glowing aura inside safe zone -->
+  <circle cx="256" cy="256" r="185" fill="url(#aura)" />
+
+  <!-- Outer soft ring inside 80% safe zone -->
+  <circle
+    cx="256"
+    cy="256"
+    r="152"
+    fill="#131c31"
+    stroke="url(#brainGrad)"
+    stroke-width="6"
+    stroke-opacity="0.55"
+  />
+
+  <!-- Stylized calm brain silhouette (left & right hemispheres) -->
+  <g fill="none" stroke="url(#brainGrad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left hemisphere -->
+    <path d="M250 166 C214 166 184 192 184 226 C168 234 160 252 164 270 C158 292 172 318 198 326 C210 342 232 348 250 340 Z" />
+    <!-- Right hemisphere -->
+    <path d="M262 166 C298 166 328 192 328 226 C344 234 352 252 348 270 C354 292 340 318 314 326 C302 342 280 348 262 340 Z" />
+    <!-- Subtle neural folds -->
+    <path d="M206 218 C220 218 228 228 224 242" stroke-width="10" stroke-opacity="0.75" />
+    <path d="M196 276 C212 276 222 286 220 298" stroke-width="10" stroke-opacity="0.75" />
+    <path d="M306 218 C292 218 284 228 288 242" stroke-width="10" stroke-opacity="0.75" />
+    <path d="M316 276 C300 276 290 286 292 298" stroke-width="10" stroke-opacity="0.75" />
+  </g>
+
+  <!-- Central glowing spark / clarity star -->
+  <path
+    d="M256 202 L268 240 L306 252 L268 264 L256 302 L244 264 L206 252 L244 240 Z"
+    fill="url(#sparkGrad)"
+  />
+</svg>

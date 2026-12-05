@@ -1,0 +1,6 @@
+{
+  "name": "BrainDump",
+  "description": "A 1-button Voice-to-Action Life Organizer that turns messy spoken or typed thoughts into a clean action plan, checklists, reminders, and ready-to-send replies.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
